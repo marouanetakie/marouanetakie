@@ -34,7 +34,7 @@ My doctoral work focuses on the **phytochemical profiling and biological evaluat
 | Repository | Description |
 |---|---|
 | [pubmed-miner](https://github.com/marouanetakie/pubmed-miner) | Automated PubMed literature retrieval — searches multiple queries via NCBI API and exports to Excel |
-| *(coming soon)* bioassay-analyzer | IC50 curve fitting, DPPH/ABTS/MTT data visualization |
+| [bioassay-analyzer](https://github.com/marouanetakie/bioassay-analyzer) | Automated IC50 fitting, dose-response curves, MIC heatmap & auto-written Results paragraph for phytochemistry research |
 | *(coming soon)* rsm-visualizer | Box-Behnken 3D surface plots from Design-Expert data |
 
 ---
