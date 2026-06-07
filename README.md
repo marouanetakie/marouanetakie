@@ -53,7 +53,6 @@ My doctoral work focuses on the **phytochemical profiling and biological evaluat
 I am actively preparing for a **postdoctoral position in Europe or the United States** in:
 - Natural products pharmacology & drug discovery
 - Ethnopharmacology & green nanobiotechnology
-- AI-assisted research workflows in phytochemistry
 
 Open to collaborations, discussions, and opportunities — feel free to reach out.
 
